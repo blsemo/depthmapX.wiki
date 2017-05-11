@@ -19,7 +19,7 @@ of the regression runner still passes the tests. Please note that the Regression
 Sometimes, it is necessary to update the base line executable (e.g. if a new command line parameter has been added to `depthmapXcli`). In this case the procedure should be:
 * Create the new version of the code, push it to github and do pull requests etc.
 * Make sure it passes all existing regression tests (goes green in travis)
-* Then make a release build for Windows, MacOs X and linux from the same version pulled off github, and replace the baseline binaries with these files.
+* Then make a release build for Windows, MacOs X and linux from the same version pulled off github, and replace the baseline binaries with these files. To create a linux build, you can use the docker image `blackseamonster/depthmapx-buildenv` if you do not have a linux machine.
 * Make sure the tests go green again
 * Only after that can any changes to tests be implemented that require these changes
 
